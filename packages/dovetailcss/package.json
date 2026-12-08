@@ -27,5 +27,8 @@
     "> 0.5%",
     "last 2 versions",
     "not dead"
-  ]
+  ],
+  "dependencies": {
+    "modern-normalize": "^3.0.1"
+  }
 }
