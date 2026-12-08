@@ -6,7 +6,7 @@ body {
 }
 
 code,
-kbd {
+samp {
   font-family: var(--font-mono);
 }
 
@@ -38,4 +38,19 @@ h4 {
 
 p {
   margin: var(--spacing-lg) 0;
+}
+
+ul:not(.list-unstyled),
+ol:not(.list-unstyled) {
+  list-style-position: outside;
+  padding-inline-start: var(--spacing-2xl);
+  margin-bottom: var(--spacing-md);
+}
+
+ul:not(.list-unstyled) {
+  list-style-type: disc;
+}
+
+ol:not(.list-unstyled) {
+  list-style-type: decimal;
 }
