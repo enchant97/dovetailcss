@@ -1,0 +1,19 @@
+:root {
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+
+  --heading-line-height: 1.2;
+
+  --font-size-3xl: 2.5rem;
+  --font-size-2xl: 2rem;
+  --font-size-xl: 1.75rem;
+  --font-size-lg: 1.25rem;
+  --font-size-md: 1rem;
+
+  --spacing: 0.25rem;
+  --spacing-sm: calc(var(--spacing) * 1);
+  --spacing-md: calc(var(--spacing) * 2);
+  --spacing-lg: calc(var(--spacing) * 4);
+  --spacing-xl: calc(var(--spacing) * 8);
+}
