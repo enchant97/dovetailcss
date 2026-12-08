@@ -1,6 +1,8 @@
-html {
+body {
   font-family: var(--font-sans);
   font-size: var(--font-size-md);
+  background-color: var(--color-root-bg);
+  color: var(--color-root-fg);
 }
 
 code,

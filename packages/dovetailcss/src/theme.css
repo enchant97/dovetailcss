@@ -16,4 +16,23 @@
   --spacing-md: calc(var(--spacing) * 2);
   --spacing-lg: calc(var(--spacing) * 4);
   --spacing-xl: calc(var(--spacing) * 8);
+
+  --color-root-bg--light: oklch(1 0 0);
+  --color-root-bg--dark: oklch(0.2 0.006 268);
+  --color-root-fg--light: oklch(0 0 0);
+  --color-root-fg--dark: oklch(0.95 0 0);
+
+  --color-root-bg: var(--color-root-bg--light);
+  --color-root-fg: var(--color-root-fg--light);
+
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-root-bg: var(--color-root-bg--dark);
+    --color-root-fg: var(--color-root-fg--dark);
+
+    color-scheme: dark;
+  }
 }
