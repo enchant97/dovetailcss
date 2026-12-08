@@ -1,0 +1,12 @@
+{
+  "name": "dovetailcss-demo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun dev.js",
+    "build": "bun build.js"
+  },
+  "dependencies": {
+    "dovetailcss": "workspace:*"
+  }
+}
