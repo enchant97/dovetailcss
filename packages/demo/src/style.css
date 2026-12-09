@@ -1,0 +1,37 @@
+@import "dovetailcss";
+
+@layer base {
+  body {
+    padding: var(--spacing-md);
+    max-width: 900px;
+    margin: 0 auto;
+  }
+}
+
+@layer components {
+  .preview-box {
+    display: flex;
+    gap: var(--spacing-sm);
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: var(--spacing-md);
+  }
+
+  .site-header {
+    display: flex;
+    align-items: center;
+    padding-bottom: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+    border-bottom: 2px solid var(--color-primary);
+
+    .site-title {
+      margin-right: auto;
+    }
+
+    nav ul {
+      display: flex;
+      gap: var(--spacing-md);
+    }
+  }
+}
