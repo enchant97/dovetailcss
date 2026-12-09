@@ -10,6 +10,7 @@
   --font-size-xl: 1.75rem;
   --font-size-lg: 1.25rem;
   --font-size-md: 1rem;
+  --font-size-sm: 0.875rem;
 
   --spacing: 0.25rem;
   --spacing-sm: calc(var(--spacing) * 1);
@@ -18,6 +19,24 @@
   --spacing-xl: calc(var(--spacing) * 6);
   --spacing-2xl: calc(var(--spacing) * 7);
   --spacing-3xl: calc(var(--spacing) * 8);
+
+  --radius-field: 0.45rem;
+
+  --color-neutral: oklch(0.45 0.006 268);
+  --color-primary: oklch(0.48 0.22 270);
+  --color-secondary: oklch(0.48 0.22 330);
+  --color-info: oklch(0.7 0.14 236);
+  --color-success: oklch(0.7 0.2 150);
+  --color-warning: oklch(0.8 0.17 93);
+  --color-error: oklch(0.7 0.2 23);
+
+  --color-neutral-content: var(--color-root-fg--dark);
+  --color-primary-content: var(--color-root-fg--dark);
+  --color-secondary-content: var(--color-root-fg--dark);
+  --color-info-content: var(--color-root-fg--light);
+  --color-success-content: var(--color-root-fg--light);
+  --color-warning-content: var(--color-root-fg--light);
+  --color-error-content: var(--color-root-fg--light);
 
   --color-root-bg--light: oklch(1 0 0);
   --color-root-bg--dark: oklch(0.2 0.006 268);

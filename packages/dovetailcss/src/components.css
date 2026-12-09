@@ -1,0 +1,75 @@
+.btn:not(.btn-link) {
+  --btn-color: var(--color-neutral);
+  --btn-color-content: var(--color-neutral-content);
+
+  text-align: center;
+  background-color: var(--btn-color);
+  color: var(--btn-color-content);
+  font-weight: 600;
+  font-size: var(--btn-font-size, var(--font-size-sm));
+  border-radius: var(--radius-field);
+  padding: var(--spacing-md);
+  transition: 300ms;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  vertical-align: middle;
+}
+
+.btn.btn-link {
+  text-decoration: underline;
+  color: var(--color-root-fg);
+  font-weight: 600;
+  font-size: var(--btn-font-size, var(--font-size-sm));
+}
+
+.btn.btn-ghost {
+  background-color: transparent;
+  border-color: transparent;
+  color: var(--color-root-fg);
+}
+
+.btn:hover {
+  background-color: color-mix(in oklch, var(--btn-color), black 10%);
+}
+
+.btn:active {
+  background-color: color-mix(in oklch, var(--btn-color), black 20%);
+}
+
+.btn:disabled,
+.disabled {
+  background-color: color-mix(in oklch, var(--btn-color), black 20%);
+  color: color-mix(in oklch, var(--btn-color-content), transparent 40%);
+  cursor: initial;
+}
+
+.btn.btn-primary {
+  --btn-color: var(--color-primary);
+  --btn-color-content: var(--color-primary-content);
+}
+
+.btn.btn-secondary {
+  --btn-color: var(--color-secondary);
+  --btn-color-content: var(--color-secondary-content);
+}
+
+.btn.btn-info {
+  --btn-color: var(--color-info);
+  --btn-color-content: var(--color-info-content);
+}
+
+.btn.btn-success {
+  --btn-color: var(--color-success);
+  --btn-color-content: var(--color-success-content);
+}
+
+.btn.btn-warning {
+  --btn-color: var(--color-warning);
+  --btn-color-content: var(--color-warning-content);
+}
+
+.btn.btn-error {
+  --btn-color: var(--color-error);
+  --btn-color-content: var(--color-error-content);
+}

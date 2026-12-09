@@ -54,3 +54,8 @@ ul:not(.list-unstyled) {
 ol:not(.list-unstyled) {
   list-style-type: decimal;
 }
+
+a,
+button {
+  cursor: pointer;
+}
