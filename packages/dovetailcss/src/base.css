@@ -1,70 +1,65 @@
-body {
+body:not(.no-base) {
   font-family: var(--font-sans);
   font-size: var(--font-size-md);
   background-color: var(--color-root-bg);
   color: var(--color-root-fg);
 }
 
-code,
-samp {
+code:not(.no-base),
+samp:not(.no-base) {
   font-family: var(--font-mono);
 }
 
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
+:is(h1, h2, h3, h4, h5, h6):not(.no-base) {
   line-height: var(--heading-line-height, 1.2);
   margin-bottom: var(--spacing-md);
 }
 
-h1 {
+h1:not(.no-base) {
   font-size: var(--font-size-3xl);
 }
 
-h2 {
+h2:not(.no-base) {
   font-size: var(--font-size-2xl);
 }
 
-h3 {
+h3:not(.no-base) {
   font-size: var(--font-size-xl);
 }
 
-h4 {
+h4:not(.no-base) {
   font-size: var(--font-size-lg);
 }
 
-p {
+p:not(.no-base) {
   margin: var(--spacing-lg) 0;
 }
 
-ul:not(.unstyled),
-ol:not(.unstyled) {
+ul:not(.no-base),
+ol:not(.no-base) {
   list-style-position: outside;
   padding-inline-start: var(--spacing-2xl);
   margin-bottom: var(--spacing-md);
 }
 
-ul:not(.unstyled) {
+ul:not(.no-base) {
   list-style-type: disc;
 }
 
-ol:not(.unstyled) {
+ol:not(.no-base) {
   list-style-type: decimal;
 }
 
-a:not(.unstyled) {
+a:not(.no-base) {
   text-decoration: underline;
 }
 
-a.disabled:not(.unstyled) {
+a.disabled:not(.no-base) {
   pointer-events: none;
   color: color-mix(in oklch, var(--color-neutral), transparent 40%);
 }
 
-button:not(.unstyled, .btn-link) {
+button:not(.no-base, .btn-link) {
   text-decoration: none;
   text-align: center;
   background-color: var(--color-neutral);
@@ -74,22 +69,22 @@ button:not(.unstyled, .btn-link) {
   transition: 300ms;
 }
 
-button:hover:not(.unstyled, .btn-link) {
+button:hover:not(.no-base, .btn-link) {
   background-color: color-mix(in oklch, var(--color-neutral), black 10%);
 }
 
-button:active:not(.unstyled, .btn-link) {
+button:active:not(.no-base, .btn-link) {
   background-color: color-mix(in oklch, var(--color-neutral), black 20%);
 }
 
-button:disabled:not(.unstyled) {
+button:disabled:not(.no-base) {
   pointer-events: none;
   background-color: color-mix(in oklch, var(--color-neutral), black 20%);
   color: color-mix(in oklch, var(--color-neutral-content), transparent 40%);
   cursor: initial;
 }
 
-table:not(.unstyled) {
+table:not(.no-base) {
   width: 100%;
   text-align: left;
   border-collapse: separate;
@@ -97,22 +92,22 @@ table:not(.unstyled) {
   border: 1px solid var(--table-border-color, var(--color-neutral));
 }
 
-table:not(.unstyled) :is(td, th) {
+table:not(.no-base) :is(td, th) {
   padding: var(--spacing-md);
 }
 
-table:not(.unstyled) :where(thead tr :is(td, th), tbody tr:not(:last-child) :is(td, th)) {
+table:not(.no-base) :where(thead tr :is(td, th), tbody tr:not(:last-child) :is(td, th)) {
   border-bottom: 1px solid var(--table-border-color, var(--color-neutral));
 }
 
-blockquote:not(.unstyled) {
+blockquote:not(.no-base) {
   border-left: 6px solid var(--bq-border-color, var(--color-neutral));
   padding-left: var(--spacing-lg);
   letter-spacing: -1px;
   font-style: italic;
 }
 
-hr:not(.unstyled) {
+hr:not(.no-base) {
   margin: 0 var(--spacing-lg);
   border-top: 2px solid var(--hr-color, var(--color-neutral));
 }
