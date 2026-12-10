@@ -16,7 +16,7 @@ h3,
 h4,
 h5,
 h6 {
-  line-height: var(--heading-line-height);
+  line-height: var(--heading-line-height, 1.2);
   margin-bottom: var(--spacing-md);
 }
 
@@ -87,4 +87,32 @@ button:disabled:not(.unstyled) {
   background-color: color-mix(in oklch, var(--color-neutral), black 20%);
   color: color-mix(in oklch, var(--color-neutral-content), transparent 40%);
   cursor: initial;
+}
+
+table:not(.unstyled) {
+  width: 100%;
+  text-align: left;
+  border-collapse: separate;
+  border-radius: var(--radius-box);
+  border: 1px solid var(--table-border-color, var(--color-neutral));
+}
+
+table:not(.unstyled) :is(td, th) {
+  padding: var(--spacing-md);
+}
+
+table:not(.unstyled) :where(thead tr :is(td, th), tbody tr:not(:last-child) :is(td, th)) {
+  border-bottom: 1px solid var(--table-border-color, var(--color-neutral));
+}
+
+blockquote:not(.unstyled) {
+  border-left: 6px solid var(--bq-border-color, var(--color-neutral));
+  padding-left: var(--spacing-lg);
+  letter-spacing: -1px;
+  font-style: italic;
+}
+
+hr:not(.unstyled) {
+  margin: 0 var(--spacing-lg);
+  border-top: 2px solid var(--hr-color, var(--color-neutral));
 }

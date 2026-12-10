@@ -3,8 +3,6 @@
   --font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
 
-  --heading-line-height: 1.2;
-
   --font-size-3xl: 2.5rem;
   --font-size-2xl: 2rem;
   --font-size-xl: 1.75rem;
@@ -21,6 +19,7 @@
   --spacing-3xl: calc(var(--spacing) * 8);
 
   --radius-field: 0.45rem;
+  --radius-box: 0.5rem;
 
   --color-neutral: oklch(0.45 0.006 268);
   --color-primary: oklch(0.48 0.22 270);
