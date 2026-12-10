@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "bun run --parallel --filter './packages/*' dev",
     "build": "bun run --filter dovetailcss build",
-    "build:demo": "bun run --filter './packages/*' build"
+    "build:docs": "bun run --filter './packages/*' build"
   },
   "devDependencies": {
     "@types/bun": "latest"

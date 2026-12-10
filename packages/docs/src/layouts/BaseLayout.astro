@@ -1,0 +1,38 @@
+---
+import '../style.css'
+const { title } = Astro.props;
+---
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="">
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <span class="site-title">Dovetail CSS Docs</span>
+        <nav>
+            <ul class="unstyled">
+                <li><a class="btn" href="/#about">About</a></li>
+                <li><a class="btn" href="/base">Base</a></li>
+                <li><a class="btn" href="/components">Components</a></li>
+            </ul>
+        </nav>
+    </header>
+    <slot/>
+    <footer>
+        <ul class="unstyled">
+            <li>dovetailcss</li>
+            <li>© Leo Spratt 2026</li>
+            <li class="powered-by">
+                Powered by <strong><a href="https://github.com/withastro/astro">Astro</a></strong> and <strong><a href="https://github.com/enchant97/dovetailcss">dovetailcss</a></strong>
+            </li>
+        </ul>
+    </footer>
+</body>
+
+</html>
