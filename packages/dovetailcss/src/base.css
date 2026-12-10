@@ -40,22 +40,51 @@ p {
   margin: var(--spacing-lg) 0;
 }
 
-ul:not(.list-unstyled),
-ol:not(.list-unstyled) {
+ul:not(.unstyled),
+ol:not(.unstyled) {
   list-style-position: outside;
   padding-inline-start: var(--spacing-2xl);
   margin-bottom: var(--spacing-md);
 }
 
-ul:not(.list-unstyled) {
+ul:not(.unstyled) {
   list-style-type: disc;
 }
 
-ol:not(.list-unstyled) {
+ol:not(.unstyled) {
   list-style-type: decimal;
 }
 
-a,
-button {
-  cursor: pointer;
+a:not(.unstyled) {
+  text-decoration: underline;
+}
+
+a.disabled:not(.unstyled) {
+  pointer-events: none;
+  color: color-mix(in oklch, var(--color-neutral), transparent 40%);
+}
+
+button:not(.unstyled, .btn-link) {
+  text-decoration: none;
+  text-align: center;
+  background-color: var(--color-neutral);
+  color: var(--color-neutral-content);
+  border-radius: var(--radius-field);
+  padding: var(--spacing-sm);
+  transition: 300ms;
+}
+
+button:hover:not(.unstyled, .btn-link) {
+  background-color: color-mix(in oklch, var(--color-neutral), black 10%);
+}
+
+button:active:not(.unstyled, .btn-link) {
+  background-color: color-mix(in oklch, var(--color-neutral), black 20%);
+}
+
+button:disabled:not(.unstyled) {
+  pointer-events: none;
+  background-color: color-mix(in oklch, var(--color-neutral), black 20%);
+  color: color-mix(in oklch, var(--color-neutral-content), transparent 40%);
+  cursor: initial;
 }

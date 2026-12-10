@@ -2,6 +2,7 @@
   --btn-color: var(--color-neutral);
   --btn-color-content: var(--color-neutral-content);
 
+  text-decoration: none;
   text-align: center;
   background-color: var(--btn-color);
   color: var(--btn-color-content);
@@ -17,8 +18,11 @@
 }
 
 .btn.btn-link {
+  --btn-color: unset;
+  --btn-color-content: var(--color-root-fg);
+
   text-decoration: underline;
-  color: var(--color-root-fg);
+  color: var(--btn-color-content);
   font-weight: 600;
   font-size: var(--btn-font-size, var(--font-size-sm));
 }
@@ -38,10 +42,11 @@
 }
 
 .btn:disabled,
-.disabled {
+.btn.disabled {
   background-color: color-mix(in oklch, var(--btn-color), black 20%);
   color: color-mix(in oklch, var(--btn-color-content), transparent 40%);
   cursor: initial;
+  pointer-events: none;
 }
 
 .btn.btn-primary {

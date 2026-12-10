@@ -34,12 +34,18 @@ h6 {
 a {
   text-decoration: none;
   color: inherit;
+  cursor: pointer;
 }
 
 a:active {
-  text-decoration: none;
+  text-decoration: initial;
 }
 
+button {
+  background-color: initial;
+  appearance: unset;
+  cursor: pointer;
+}
 
 /* remove list styling */
 ol,
