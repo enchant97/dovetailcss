@@ -90,6 +90,7 @@ table:not(.no-base) {
   border-collapse: separate;
   border-radius: var(--radius-box);
   border: 1px solid var(--table-border-color, var(--color-neutral));
+  margin: var(--spacing-md) 0;
 }
 
 table:not(.no-base) :is(td, th) {
