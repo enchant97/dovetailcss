@@ -15,3 +15,26 @@ dovetailcss is a design toolkit that can be used as a starting point for buildin
 - OKLCH colors
 - Customisable by css variables
 - Dark/Light mode support
+
+### Structure
+The CSS framework it split into separate modules using Cascade Layers.
+
+By default they apply in the below order:
+
+1. `reset` - Normalize CSS styling across different browsers and remove certain defaults
+2. `theme` - Provide CSS variables, used across framework
+3. `base` - Provide base html elements with styling
+4. `components` - Custom components, built using classes e.g. buttons
+5. `utilities` - Utility classes e.g. background color
+
+Depending on your project you may not want certain features. To get a minimal feature set, you can remove "components" and/or "utilities" and/or "base". Generally you want to always include "reset" and "theme".
+
+If you wish to extend/override styling of an element you should ensure you place it in the relevant layer. For example to edit a `.btn` you would place it like shown below:
+
+```css
+@layer components {
+    .btn {
+        /* your styling here */
+    }
+}
+```
