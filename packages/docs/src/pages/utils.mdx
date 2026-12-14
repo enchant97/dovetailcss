@@ -1,0 +1,70 @@
+---
+layout: "../layouts/ProseLayout.astro"
+title: Utils
+---
+
+import SectionH2 from '../components/SectionH2.astro'
+
+<SectionH2 title="Font Family">
+    Set the elements font family.
+
+    - Uses the CSS variable `--font-*`
+
+    <div class="preview-box-col">
+        <span class="ff-sans">.ff-sans Font Family</span>
+        <span class="ff-serif">.ff-serif Font Family</span>
+        <span class="ff-mono">.ff-mono Font Family</span>
+    </div>
+</SectionH2>
+<SectionH2 title="Font Size">
+    Changes just the elements font size.
+
+    - Uses the CSS variable `--font-size-*`
+
+    <div class="preview-box-col">
+        <span class="fs-xs">.fs-xs Font Size</span>
+        <span class="fs-sm">.fs-sm Font Size</span>
+        <span class="fs-md">.fs-md Font Size</span>
+        <span class="fs-lg">.fs-lg Font Size</span>
+        <span class="fs-xl">.fs-xl Font Size</span>
+        <span class="fs-2xl">.fs-2xl Font Size</span>
+        <span class="fs-3xl">.fs-3xl Font Size</span>
+        <span class="fs-4xl">.fs-4xl Font Size</span>
+        <span class="fs-5xl">.fs-5xl Font Size</span>
+        <span class="fs-6xl">.fs-6xl Font Size</span>
+    </div>
+</SectionH2>
+<SectionH2 title="Foreground Color">
+    Set the elements foreground color (text color).
+
+    - Uses the CSS variable `--color-*`
+    - Depending on the background color, it may not be accessibility friendly
+    - It is advised to use background colors, to ensure visibility where possible
+
+    <div class="preview-box-col">
+        <span class="fg-neutral">.fg-neutral Foreground Color</span>
+        <span class="fg-primary">.fg-primary Foreground Color</span>
+        <span class="fg-secondary">.fg-secondary Foreground Color</span>
+        <span class="fg-info">.fg-info Foreground Color</span>
+        <span class="fg-success">.fg-success Foreground Color</span>
+        <span class="fg-warning">.fg-warning Foreground Color</span>
+        <span class="fg-error">.fg-error Foreground Color</span>
+    </div>
+</SectionH2>
+<SectionH2 title="Background Color">
+    Set an elements background color.
+
+    - Uses the CSS variable `--color-*` for background color
+    - Uses the CSS variable `--color-*-content` for foreground color
+    - Automatically sets the corresponding content color for text; ensuring it remains visible without any further modification.
+
+    <div class="preview-box-col">
+        <div class="bg-neutral">.bg-neutral Background Color</div>
+        <div class="bg-primary">.bg-primary Background Color</div>
+        <div class="bg-secondary">.bg-secondary Background Color</div>
+        <div class="bg-info">.bg-info Background Color</div>
+        <div class="bg-success">.bg-success Background Color</div>
+        <div class="bg-warning">.bg-warning Background Color</div>
+        <div class="bg-error">.bg-error Background Color</div>
+    </div>
+</SectionH2>
