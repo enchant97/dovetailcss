@@ -65,6 +65,7 @@ button:not(.no-base, .btn-link) {
   background-color: var(--color-neutral);
   color: var(--color-neutral-content);
   border-radius: var(--radius-field);
+  border: 1px solid color-mix(in oklch, var(--color-neutral), var(--color-neutral-content) 15%);
   padding: var(--spacing-sm);
   transition: 300ms;
 }

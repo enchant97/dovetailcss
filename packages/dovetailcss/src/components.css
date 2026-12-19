@@ -1,6 +1,7 @@
 .btn:not(.btn-link) {
   --btn-color: var(--color-neutral);
   --btn-color-content: var(--color-neutral-content);
+  --btn-border-color: color-mix(in oklch, var(--btn-color), var(--btn-color-content) 15%);
 
   text-decoration: none;
   text-align: center;
@@ -9,6 +10,7 @@
   font-weight: 600;
   font-size: var(--btn-font-size, var(--font-size-sm));
   border-radius: var(--radius-field);
+  border: 1px solid var(--btn-border-color);
   padding: var(--spacing-md);
   transition: 300ms;
   display: inline-flex;
@@ -35,10 +37,12 @@
 
 .btn:hover {
   background-color: color-mix(in oklch, var(--btn-color), black 10%);
+  border: 1px solid var(--btn-border-color);
 }
 
 .btn:active {
   background-color: color-mix(in oklch, var(--btn-color), black 20%);
+  border: 1px solid var(--btn-border-color);
 }
 
 .btn:disabled,
