@@ -109,6 +109,6 @@ blockquote:not(.no-base) {
 }
 
 hr:not(.no-base) {
-  margin: 0 var(--spacing-lg);
+  margin: var(--spacing-md) var(--spacing-xl);
   border-top: 2px solid var(--hr-color, var(--color-neutral));
 }
