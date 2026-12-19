@@ -1,3 +1,37 @@
+.join {
+  display: inline-flex;
+  align-items: stretch;
+  gap: 0;
+
+  .join-item:not(:first-child, :last-child) {
+    border-radius: 0;
+  }
+}
+
+.join:not(.join-vertical) .join-item:first-child {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.join:not(.join-vertical) .join-item:last-child {
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.join.join-vertical {
+  flex-direction: column;
+
+  .join-item:first-child {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+  }
+
+  .join-item:last-child {
+    border-top-left-radius: 0;
+    border-top-right-radius: 0;
+  }
+}
+
 .ff-sans {
   font-family: var(--font-sans);
 }
