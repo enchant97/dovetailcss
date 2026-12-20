@@ -1,0 +1,12 @@
+{
+  "name": "dovetailcss-skill",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dovetailcss-skill": "./cli/cli.js"
+  },
+  "files": [
+    "bin",
+    "skill-src"
+  ]
+}
