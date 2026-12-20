@@ -2,13 +2,14 @@
   --btn-color: var(--color-neutral);
   --btn-color-content: var(--color-neutral-content);
   --btn-border-color: color-mix(in oklch, var(--btn-color), var(--btn-color-content) 15%);
+  --btn-font-size: var(--font-size-sm);
 
   text-decoration: none;
   text-align: center;
   background-color: var(--btn-color);
   color: var(--btn-color-content);
   font-weight: 600;
-  font-size: var(--btn-font-size, var(--font-size-sm));
+  font-size: var(--btn-font-size);
   border-radius: var(--radius-field);
   border: 1px solid var(--btn-border-color);
   padding: var(--spacing-md);
@@ -26,7 +27,7 @@
   text-decoration: underline;
   color: var(--btn-color-content);
   font-weight: 600;
-  font-size: var(--btn-font-size, var(--font-size-sm));
+  font-size: var(--btn-font-size);
 }
 
 .btn.btn-ghost {
