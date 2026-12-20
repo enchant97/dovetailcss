@@ -11,7 +11,8 @@ samp:not(.no-base) {
 }
 
 :is(h1, h2, h3, h4, h5, h6):not(.no-base) {
-  line-height: var(--heading-line-height, 1.2);
+  --heading-line-height: 1.2;
+  line-height: var(--heading-line-height);
   margin-bottom: var(--spacing-md);
 }
 
@@ -107,11 +108,12 @@ input:disabled:not(.no-base)::placeholder {
 }
 
 table:not(.no-base) {
+  --table-border-color: var(--color-neutral);
   width: 100%;
   text-align: left;
   border-collapse: separate;
   border-radius: var(--radius-box);
-  border: 1px solid var(--table-border-color, var(--color-neutral));
+  border: 1px solid var(--table-border-color);
   margin: var(--spacing-md) 0;
 }
 
@@ -120,17 +122,19 @@ table:not(.no-base) :is(td, th) {
 }
 
 table:not(.no-base) :where(thead tr :is(td, th), tbody tr:not(:last-child) :is(td, th)) {
-  border-bottom: 1px solid var(--table-border-color, var(--color-neutral));
+  border-bottom: 1px solid var(--table-border-color);
 }
 
 blockquote:not(.no-base) {
-  border-left: 6px solid var(--bq-border-color, var(--color-neutral));
+  --bq-border-color: var(--color-neutral);
+  border-left: 6px solid var(--bq-border-color);
   padding-left: var(--spacing-lg);
   letter-spacing: -1px;
   font-style: italic;
 }
 
 hr:not(.no-base) {
+  --hr-color: var(--color-neutral);
   margin: var(--spacing-md) var(--spacing-xl);
-  border-top: 2px solid var(--hr-color, var(--color-neutral));
+  border-top: 2px solid var(--hr-color);
 }
