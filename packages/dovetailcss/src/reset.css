@@ -47,6 +47,10 @@ button {
   cursor: pointer;
 }
 
+input {
+  background-color: transparent;
+}
+
 /* remove list styling */
 ol,
 ul,

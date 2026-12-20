@@ -85,6 +85,27 @@ button:disabled:not(.no-base) {
   cursor: initial;
 }
 
+input:not(.no-base) {
+  background-color: var(--color-neutral);
+  color: var(--color-neutral-content);
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-field);
+  border: 1px solid color-mix(in oklch, var(--color-neutral), var(--color-neutral-content) 15%);
+}
+
+input:disabled:not(.no-base) {
+  background-color: color-mix(in oklch, var(--color-neutral), black 10%);
+  color: color-mix(in oklch, var(--color-neutral-content), transparent 10%);
+}
+
+input:not(.no-base)::placeholder {
+  color: color-mix(in oklch, var(--color-neutral-content), transparent 30%);
+}
+
+input:disabled:not(.no-base)::placeholder {
+  color: color-mix(in oklch, initial, transparent 10%);
+}
+
 table:not(.no-base) {
   width: 100%;
   text-align: left;

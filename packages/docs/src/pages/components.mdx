@@ -1,0 +1,85 @@
+---
+layout: "../layouts/ProseLayout.astro"
+title: Components
+---
+
+import SectionH2 from '../components/SectionH2.astro'
+
+Components provide a common styling decisions to common components that may appear in a app or website. These override or extend styles provided by base.
+
+<SectionH2 title="Buttons">
+    <div class="preview-box">
+        <button class="btn">Button</button>
+    </div>
+
+    ### Colors
+
+    <div class="preview-box">
+        <button class="btn btn-primary">Primary Button</button>
+        <button class="btn btn-secondary">Secondary Button</button>
+        <button class="btn btn-info">Info Button</button>
+        <button class="btn btn-success">Success Button</button>
+        <button class="btn btn-warning">Warning Button</button>
+        <button class="btn btn-error">Error Button</button>
+    </div>
+
+    ### Misc Styles
+
+    <div class="preview-box">
+        <button class="btn btn-ghost">Ghost Button</button>
+        <a class="btn btn-link">Link Button</a>
+    </div>
+
+    ### Disabled
+
+    <div class="preview-box">
+        <button class="btn" disabled>Disabled Button</button>
+    </div>
+</SectionH2>
+
+<SectionH2 title="Text Input">
+    <div class="preview-box-col">
+        <input class="input" type="text" placeholder="Type text here..." />
+    </div>
+
+    ### Colors
+
+    <div class="preview-box-col">
+        <input class="input input-primary" type="text" placeholder="Primary" />
+        <input class="input input-secondary" type="text" placeholder="Secondary" />
+        <input class="input input-info" type="text" placeholder="Info" />
+        <input class="input input-success" type="text" placeholder="Success" />
+        <input class="input input-warning" type="text" placeholder="Warning" />
+        <input class="input input-error" type="text" placeholder="Error" />
+    </div>
+
+    ### Sizes
+
+    <div class="preview-box-col">
+        <input class="input input-xs" type="text" placeholder="Text Input XSmall" />
+        <input class="input input-sm" type="text" placeholder="Text Input Small" />
+        <input class="input input-md" type="text" placeholder="Text Input Medium" />
+        <input class="input input-lg" type="text" placeholder="Text Input Large" />
+        <input class="input input-xl" type="text" placeholder="Text Input XLarge" />
+    </div>
+
+    ### Disabled
+
+    <div class="preview-box-col">
+        <input class="input" type="text" placeholder="don't type text here..." disabled />
+    </div>
+
+</SectionH2>
+
+<SectionH2 title="Label">
+    <div class="preview-box-col">
+        <label class="input">
+            <span class="label">My Label</span>
+            <input type="text" placeholder="Type text here..." />
+        </label>
+        <label class="input">
+            <input type="text" placeholder="Type text here..." />
+            <span class="label">My Label</span>
+        </label>
+    </div>
+</SectionH2>
