@@ -83,3 +83,21 @@
   --btn-color: var(--color-error);
   --btn-color-content: var(--color-error-content);
 }
+
+.btn.btn-xs {
+  --btn-font-size: var(--font-size-xs);
+  padding: var(--spacing-sm);
+}
+
+.btn.btn-sm {
+  --btn-font-size: var(--font-size-sm);
+  padding: var(--spacing-sm);
+}
+
+.btn.btn-lg {
+  --btn-font-size: var(--font-size-lg);
+}
+
+.btn.btn-xl {
+  --btn-font-size: var(--font-size-xl);
+}
