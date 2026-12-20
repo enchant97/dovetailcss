@@ -1,0 +1,106 @@
+.input {
+  --input-color: var(--color-root-bg);
+  --input-color-content: var(--color-root-fg);
+  --input-border-color: var(--color-neutral);
+  --input-font-size: var(--font-size-md);
+
+  text-align: start;
+  font-size: var(--input-font-size);
+  background-color: var(--input-color);
+  color: var(--input-color-content);
+  border-radius: var(--radius-field);
+  border: 1px solid var(--input-border-color);
+  padding: 0 var(--spacing-md);
+  width: clamp(3rem, 20rem, 100%);
+  height: calc(var(--spacing-md) * 2 + var(--input-font-size));
+
+  display: inline-flex;
+  align-items: center;
+}
+
+input.input::placeholder,
+.input input::placeholder {
+  color: color-mix(in oklch, var(--color-root-fg), transparent 50%);
+}
+
+.input:focus,
+.input:focus-within {
+  outline: var(--input-border-color) solid 2px;
+}
+
+.input :first-child.label {
+  border-inline-end: 1px solid var(--input-border-color);
+}
+
+.input :last-child.label {
+  border-inline-start: 1px solid var(--input-border-color);
+}
+
+.input input {
+  height: calc(var(--spacing-md) * 2 + var(--input-font-size));
+  padding: 0 var(--spacing-md);
+  flex-grow: 1;
+  background-color: transparent;
+  border: none;
+}
+
+.input :is(input:focus, input:focus-within) {
+  outline: none;
+}
+
+.input:disabled,
+.input.disabled {
+  background-color: color-mix(in oklch, var(--input-color), black 20%);
+  color: color-mix(in oklch, var(--input-color-content), transparent 40%);
+  cursor: initial;
+  pointer-events: none;
+}
+
+.input:is(:disabled, .disabled)::placeholder,
+.input input:disabled::placeholder {
+  color: color-mix(in oklch, var(--input-color-content), transparent 80%);
+}
+
+.input.input-primary {
+  --input-border-color: var(--color-primary);
+}
+
+.input.input-secondary {
+  --input-border-color: var(--color-secondary);
+}
+
+.input.input-info {
+  --input-border-color: var(--color-info);
+}
+
+.input.input-success {
+  --input-border-color: var(--color-success);
+}
+
+.input.input-warning {
+  --input-border-color: var(--color-warning);
+}
+
+.input.input-error {
+  --input-border-color: var(--color-error);
+}
+
+.input.input-xs {
+  --input-font-size: var(--font-size-xs);
+  --label-font-size: var(--font-size-xs);
+}
+
+.input.input-sm {
+  --input-font-size: var(--font-size-sm);
+  --label-font-size: var(--font-size-xs);
+}
+
+.input.input-lg {
+  --input-font-size: var(--font-size-lg);
+  --label-font-size: var(--font-size-md);
+}
+
+.input.input-xl {
+  --input-font-size: var(--font-size-xl);
+  --label-font-size: var(--font-size-lg);
+}
