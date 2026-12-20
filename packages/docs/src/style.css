@@ -27,6 +27,11 @@
 }
 
 @layer components {
+  .astro-code {
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-box);
+  }
+
   .preview-box {
     display: flex;
     gap: var(--spacing-sm);
@@ -41,7 +46,8 @@
 
   .preview-box-col {
     display: flex;
-    flex-direction: column;;
+    flex-direction: column;
+    ;
     gap: var(--spacing-sm);
     justify-content: center;
     align-items: center;
