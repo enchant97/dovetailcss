@@ -1,7 +1,3 @@
----
-description: Usage rules to follow when using dovetailcss
----
-
 # Usage
 
 ## Usage Rules

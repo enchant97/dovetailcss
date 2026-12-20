@@ -10,8 +10,8 @@ DovetailCSS is a CSS-only framework, with base styling, utilities and components
 
 ## Start here
 
-- Read `usage/SKILL.md` for naming conventions, and responsive rules.
-- Read `colors/SKILL.md` before choosing any color or theme value.
+- Read `usage.md` for naming conventions, and responsive rules.
+- Read `colors.md` before choosing any color or theme value.
 - Before writing markup for a component, read its file in the index below.
 
 ## Core rules

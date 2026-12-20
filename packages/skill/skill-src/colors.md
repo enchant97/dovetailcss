@@ -1,7 +1,3 @@
----
-description: Color rules that must be used in dovetailcss
----
-
 # Colors
 
 ## Color Names
