@@ -1,0 +1,20 @@
+---
+import SectionH2 from "@/components/SectionH2.astro";
+import ProseLayout from "@/layouts/ProseLayout.astro"
+import { getCollection } from "astro:content";
+const pages = await getCollection("components")
+---
+
+<ProseLayout frontmatter={{title: "Components"}}>
+    <p>
+    Components provide a common styling decisions to common components that may appear in a app or website. These override or extend styles provided by base.
+    </p>
+
+    <SectionH2 title="Available Components">
+        <ul>
+            {pages.map((page) => (
+                <li><a href={`/components/${page.id}`}>{page.data.title}</a></li>
+            ))}
+        </ul>
+    </SectionH2>
+</ProseLayout>

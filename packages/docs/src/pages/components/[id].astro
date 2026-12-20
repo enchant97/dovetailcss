@@ -1,0 +1,24 @@
+---
+import ProseLayout from "@/layouts/ProseLayout.astro";
+import { render } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
+
+interface Props {
+  page: CollectionEntry<"components">
+}
+
+export async function getStaticPaths() {
+  const pages = await getCollection("components");
+  return pages.map(page => ({
+    params: { id: page.id },
+    props: { page},
+  }));
+}
+
+const { page } = Astro.props;
+const { Content } = await render(page);
+---
+
+<ProseLayout frontmatter={page.data}>
+    <Content/>
+</ProseLayout>
