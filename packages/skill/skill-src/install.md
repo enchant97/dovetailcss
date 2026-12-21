@@ -13,7 +13,7 @@ Add to project dependencies.
 Then add to the global CSS file.
 
 ```css
-@import dovetailcss;
+@import "dovetailcss";
 ```
 
 ## Build

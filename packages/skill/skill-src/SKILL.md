@@ -1,12 +1,12 @@
 ---
 name: dovetailcss
-description: Offical dovetailcss framework skill. Used when you write/review HTML or JSX code.
+description: Official DovetailCSS framework skill. Use when installing DovetailCSS, or when writing or reviewing HTML, JSX or CSS in a project that uses it, including buttons, grouped controls, colors, theming and typography, even if the framework isn't named.
 license: MIT
 ---
 
 # DovetailCSS
 
-DovetailCSS is a CSS-only framework, with base styling, utilities and components.
+DovetailCSS is a CSS-only framework, with reset, base styling, components and utilities.
 
 ## Start here
 
@@ -27,7 +27,7 @@ DovetailCSS is a CSS-only framework, with base styling, utilities and components
 Read the matching file before using a component.
 
 - [Button](components/button.md)
-- [Join](utils/join.md)
+- [Join](components/join.md)
 
 ## Utilities
 

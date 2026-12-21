@@ -27,9 +27,11 @@ To override the built-in color theme use the "theme" layer and ensure light and 
 
 ```css
 @layer theme {
-    --color-neutral--dark: black;
-    --color-neutral-content--dark: white;
-    --color-neutral--light: white;
-    --color-neutral-content--light: dark;
+    :root {
+        --color-neutral--dark: black;
+        --color-neutral-content--dark: white;
+        --color-neutral--light: white;
+        --color-neutral-content--light: black;
+    }
 }
 ```
