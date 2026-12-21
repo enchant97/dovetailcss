@@ -27,6 +27,7 @@ DovetailCSS is a CSS-only framework, with base styling, utilities and components
 Read the matching file before using a component.
 
 - [Button](components/button.md)
+- [Join](utils/join.md)
 
 ## Utilities
 
@@ -34,7 +35,6 @@ Read the matching file before using a utility.
 
 - [Color](utils/color.md)
 - [Typography](utils/typography.md)
-- [Join](utils/join.md)
 
 ## When something isn't covered
 
