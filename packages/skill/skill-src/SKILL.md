@@ -17,10 +17,11 @@ DovetailCSS is a CSS-only framework, with reset, base styling, components and ut
 | Colors and themes | [colors.md](./colors.md) | must read before using colors |
 
 ## Core rules
-- Never invent class names that aren't in a component/utility file
+- Never invent class names that aren't in a component/utility file, unless producing a custom one
 - Copy the HTML structure from the component file exactly.
 - Prefer a utility class or variable over custom CSS when one exists.
 - Use semantic color names (`primary`, `error`), never raw hex values.
+- Add custom styling into the relevant CSS layer
 
 ## Components
 
