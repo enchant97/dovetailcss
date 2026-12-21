@@ -10,9 +10,11 @@ DovetailCSS is a CSS-only framework, with base styling, utilities and components
 
 ## Start here
 
-- Read `usage.md` for naming conventions, and responsive rules.
-- Read `colors.md` before choosing any color or theme value.
-- Before writing markup for a component, read its file in the index below.
+| Task | Guide | Notes |
+|---|---|---|
+| Install dovetailcss | [install.md](./install.md) | if project does not have dovetailcss, use this guide |
+| How to use framework | [usage.md](./usage.md) | naming conventions, and responsive rules |
+| Colors and themes | [colors.md](./colors.md) | must read before using colors |
 
 ## Core rules
 - Never invent class names that aren't in a component/utility file
@@ -36,4 +38,4 @@ Read the matching file before using a utility.
 
 ## When something isn't covered
 
-If a component or class isn't listed here, say so rather than guessing a class name. Suggest building it and placing in the correct layer.
+If a component or class isn't listed here, say so rather than guessing a class name. Suggest building it and placing in the correct CSS layer.
