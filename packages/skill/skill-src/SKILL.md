@@ -29,6 +29,8 @@ Read the matching file before using a component.
 
 - [Button](components/button.md)
 - [Join](components/join.md)
+- [Label](components/label.md)
+- [Text Input](components/text-input.md)
 
 ## Utilities
 
