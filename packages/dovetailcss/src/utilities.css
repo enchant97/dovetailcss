@@ -50,6 +50,10 @@
   font-size: var(--font-size-6xl);
 }
 
+.fg-root {
+  color: var(--color-root);
+}
+
 .fg-neutral {
   color: var(--color-neutral);
 }
@@ -76,6 +80,11 @@
 
 .fg-error {
   color: var(--color-error);
+}
+
+.bg-root {
+  background-color: var(--color-root);
+  color: var(--color-root-content);
 }
 
 .bg-neutral {

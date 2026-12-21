@@ -26,6 +26,11 @@
   --radius-field: 0.45rem;
   --radius-box: 0.5rem;
 
+  --color-root--light: oklch(1 0 0);
+  --color-root--dark: oklch(0.2 0.006 268);
+  --color-root-content--light: oklch(0 0 0);
+  --color-root-content--dark: oklch(0.95 0 0);
+
   --color-neutral: oklch(0.45 0.006 268);
   --color-primary: oklch(0.48 0.22 270);
   --color-secondary: oklch(0.48 0.22 330);
@@ -34,30 +39,23 @@
   --color-warning: oklch(0.8 0.17 93);
   --color-error: oklch(0.7 0.2 23);
 
-  --color-neutral-content: var(--color-root-fg--dark);
-  --color-primary-content: var(--color-root-fg--dark);
-  --color-secondary-content: var(--color-root-fg--dark);
-  --color-info-content: var(--color-root-fg--light);
-  --color-success-content: var(--color-root-fg--light);
-  --color-warning-content: var(--color-root-fg--light);
-  --color-error-content: var(--color-root-fg--light);
-
-  --color-root-bg--light: oklch(1 0 0);
-  --color-root-bg--dark: oklch(0.2 0.006 268);
-  --color-root-fg--light: oklch(0 0 0);
-  --color-root-fg--dark: oklch(0.95 0 0);
-
-  --color-root-bg: var(--color-root-bg--light);
-  --color-root-fg: var(--color-root-fg--light);
+  --color-neutral-content: var(--color-root-content--dark);
+  --color-primary-content: var(--color-root-content--dark);
+  --color-secondary-content: var(--color-root-content--dark);
+  --color-info-content: var(--color-root-content--light);
+  --color-success-content: var(--color-root-content--light);
+  --color-warning-content: var(--color-root-content--light);
+  --color-error-content: var(--color-root-content--light);
 
   color-scheme: light;
+  --color-root: var(--color-root--light);
+  --color-root-content: var(--color-root-content--light);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --color-root-bg: var(--color-root-bg--dark);
-    --color-root-fg: var(--color-root-fg--dark);
-
+    --color-root: var(--color-root--dark);
+    --color-root-content: var(--color-root-content--dark);
     color-scheme: dark;
   }
 }

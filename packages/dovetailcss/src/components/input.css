@@ -1,6 +1,6 @@
 .input {
-  --input-color: var(--color-root-bg);
-  --input-color-content: var(--color-root-fg);
+  --input-color: var(--color-root);
+  --input-color-content: var(--color-root-content);
   --input-border-color: var(--color-neutral);
   --input-font-size: var(--font-size-md);
 
@@ -20,7 +20,7 @@
 
 input.input::placeholder,
 .input input::placeholder {
-  color: color-mix(in oklch, var(--color-root-fg), transparent 50%);
+  color: color-mix(in oklch, var(--color-root-content), transparent 50%);
 }
 
 .input:focus,

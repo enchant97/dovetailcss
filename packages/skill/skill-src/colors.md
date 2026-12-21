@@ -2,6 +2,8 @@
 
 ## Color Names
 
+- `root`
+- `root-content`
 - `neutral`
 - `neutral-content`
 - `primary`

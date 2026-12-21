@@ -1,8 +1,8 @@
 body:not(.no-base) {
   font-family: var(--font-sans);
   font-size: var(--font-size-md);
-  background-color: var(--color-root-bg);
-  color: var(--color-root-fg);
+  background-color: var(--color-root);
+  color: var(--color-root-content);
 }
 
 code:not(.no-base),

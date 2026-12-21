@@ -5,7 +5,7 @@
 - class pattern: `bg-{COLOR}`
 - variable pattern: `--color-{COLOR}`
 - sets: `background-color` & `color`
-- color: `neutral`, `primary`, `secondary`, `info`, `success`, `warning`, `error`
+- color: `root`, `neutral`, `primary`, `secondary`, `info`, `success`, `warning`, `error`
 
 ### Example
 
@@ -18,7 +18,7 @@
 - class pattern: `fg-{COLOR}`
 - variable pattern: `--color-{COLOR}`
 - sets: `color`
-- color: `neutral`, `primary`, `secondary`, `info`, `success`, `warning`, `error`
+- color: `root`, `neutral`, `primary`, `secondary`, `info`, `success`, `warning`, `error`
 
 ### Example
 
