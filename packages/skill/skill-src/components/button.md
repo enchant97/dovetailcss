@@ -3,7 +3,7 @@
 
 - component: `btn`
 - color: `btn-primary`, `btn-secondary`, `btn-info`, `btn-success`, `btn-warning`, `btn-error`
-- style: `btn-ghost`, `btn-link`
+- style: `btn-ghost`, `btn-link`, `btn-square`, `btn-circle`, `btn-block`
 - size: `btn-xs`, `btn-sm`, `btn-lg`, `btn-xl`
 - behavior: `disabled`
 

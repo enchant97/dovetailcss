@@ -21,6 +21,21 @@
   vertical-align: middle;
 }
 
+.btn.btn-square {
+  height: calc(var(--spacing-md) * 2 + var(--btn-font-size));
+  width: calc(var(--spacing-md) * 2 + var(--btn-font-size));
+}
+
+.btn.btn-circle {
+  height: calc(var(--spacing-md) * 2 + var(--btn-font-size));
+  width: calc(var(--spacing-md) * 2 + var(--btn-font-size));
+  border-radius: 99999px;
+}
+
+.btn.btn-block {
+  width: 100%;
+}
+
 .btn.btn-link {
   --btn-color: unset;
   --btn-color-content: var(--color-root-content);
