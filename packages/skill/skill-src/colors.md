@@ -4,6 +4,10 @@
 
 - `root`
 - `root-content`
+- `base-100`
+- `base-200`
+- `base-300`
+- `base-content`
 - `neutral`
 - `neutral-content`
 - `primary`

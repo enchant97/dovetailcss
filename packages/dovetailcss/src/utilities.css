@@ -54,6 +54,18 @@
   color: var(--color-root);
 }
 
+.fg-base-100 {
+  color: var(--color-base-100);
+}
+
+.fg-base-200 {
+  color: var(--color-base-200);
+}
+
+.fg-base-300 {
+  color: var(--color-base-300);
+}
+
 .fg-neutral {
   color: var(--color-neutral);
 }
@@ -85,6 +97,21 @@
 .bg-root {
   background-color: var(--color-root);
   color: var(--color-root-content);
+}
+
+.bg-base-100 {
+  background-color: var(--color-base-100);
+  color: var(--color-base-content);
+}
+
+.bg-base-200 {
+  background-color: var(--color-base-200);
+  color: var(--color-base-content);
+}
+
+.bg-base-300 {
+  background-color: var(--color-base-300);
+  color: var(--color-base-content);
 }
 
 .bg-neutral {
