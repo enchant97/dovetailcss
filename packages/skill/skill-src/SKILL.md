@@ -27,6 +27,7 @@ DovetailCSS is a CSS-only framework, with reset, base styling, components and ut
 
 Read the matching file before using a component.
 
+- [Box](components/box.md)
 - [Button](components/button.md)
 - [Join](components/join.md)
 - [Label](components/label.md)

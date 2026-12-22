@@ -1,0 +1,43 @@
+---
+title: Box
+---
+
+import SectionH2 from '@/components/SectionH2.astro'
+
+A box allows the placement of elements in a panel like look. Has several elevation levels and padding sizes.
+
+<SectionH2 title="Box">
+    <div class="preview-box flex-col">
+        <div class="box">I'm a Box</div>
+    </div>
+</SectionH2>
+
+<SectionH2 title="Elevations">
+    <div class="preview-box flex-col">
+        <div style="padding: 2rem;" class="box box-1">I'm a Box 1</div>
+        <div style="padding: 2rem;" class="box box-2">I'm a Box 2</div>
+        <div style="padding: 2rem;" class="box box-3">I'm a Box 3</div>
+    </div>
+</SectionH2>
+
+<SectionH2 title="Padding">
+    <div class="preview-box flex-col">
+        <div class="box box-xs">XSmall</div>
+        <div class="box box-sm">Small</div>
+        <div class="box">Medium</div>
+        <div class="box box-lg">Large</div>
+        <div class="box box-xl">XLarge</div>
+    </div>
+</SectionH2>
+
+<SectionH2 title="CSS Variables">
+These variables are adjusted for variants. If you want to create your own variant, adjust them in your own class.
+
+| Name | CSS Variable |
+| :-   | :-           |
+| Background Color | `--box-color` |
+| Font Color  | `--box-color-content` |
+| Border Color | `--box-border-color` |
+| Padding | `--box-padding` |
+
+</SectionH2>

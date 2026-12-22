@@ -1,0 +1,45 @@
+.box {
+  --box-color: var(--color-root);
+  --box-color-content: var(--color-root-content);
+  --box-border-color: color-mix(in oklch, var(--box-color), var(--color-root-content) 15%);
+  --box-padding: var(--spacing-md);
+  background-color: var(--box-color);
+  color: var(--box-color-content);
+  border-radius: var(--radius-box);
+  border: 1px solid var(--box-border-color);
+  padding: var(--box-padding);
+}
+
+.box.box-1,
+.box.box-2,
+.box.box-3 {
+  --box-color-content: var(--color-base-content);
+}
+
+.box.box-1 {
+  --box-color: var(--color-base-100);
+}
+
+.box.box-2 {
+  --box-color: var(--color-base-200);
+}
+
+.box.box-3 {
+  --box-color: var(--color-base-300);
+}
+
+.box.box-xs {
+  --box-padding: var(--spacing-xs);
+}
+
+.box.box-sm {
+  --box-padding: var(--spacing-sm);
+}
+
+.box.box-lg {
+  --box-padding: var(--spacing-lg);
+}
+
+.box.box-xl {
+  --box-padding: var(--spacing-xl);
+}
