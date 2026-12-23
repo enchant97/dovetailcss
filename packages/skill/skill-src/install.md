@@ -16,7 +16,15 @@ Then add to the global CSS file.
 @import "dovetailcss";
 ```
 
-## Build
+## Build From Source
+
+First clone the repository:
+
+```
+git clone --depth 1 https://github.com/enchant97/dovetailcss.git
+```
+
+Then run build command:
 
 ```
 bun run build
@@ -24,7 +32,7 @@ bun run build
 
 Copy the contents of the folder `packages/dovetailcss/dist` to project static files.
 
-Then add to head:
+Then add to head, should be the first stylesheet defined:
 
 ```html
 <link href="static/dovetailcss.css" rel="stylesheet" type="text/css" />

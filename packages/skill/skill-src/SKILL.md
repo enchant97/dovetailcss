@@ -6,7 +6,13 @@ license: MIT
 
 # DovetailCSS
 
-DovetailCSS is a CSS-only framework, with reset, base styling, components and utilities.
+DovetailCSS is a CSS-only UI framework/toolkit. It is designed as a solid starting point for providing the base styling and common general purpose components. It is expected to be expanded and customised.
+
+## Feature Shortlist
+- CSS reset
+- Base styling for most HTML elements, removing the need for "prose"
+- Theming with dark/light support
+- Components and utilities such as buttons
 
 ## Start here
 
